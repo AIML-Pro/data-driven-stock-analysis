@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
